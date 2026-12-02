@@ -1,0 +1,13 @@
+# Build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!frontend/.env.example
+
+# IDE files
+.idea/workspace.xml
+.idea/shelf/
